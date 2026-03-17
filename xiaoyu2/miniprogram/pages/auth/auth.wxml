@@ -1,0 +1,14 @@
+<!-- pages/auth/auth.wxml -->
+<view class="container">
+  <view class="header">
+    <view class="title">身份认证</view>
+    <view class="subtitle">认证后方可使用知笺社区发布与互动功能</view>
+  </view>
+  
+  <view class="form-group">
+    <input class="input" placeholder="请输入你的学号" bindinput="inputStudentId" />
+    <input class="input" placeholder="请输入你的班级 (如: 计科2101)" bindinput="inputClass" />
+  </view>
+  
+  <button class="btn-submit" bindtap="submitAuth">提交认证</button>
+</view>

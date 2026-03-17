@@ -1,0 +1,28 @@
+/* pages/index/index.wxss */
+page { background-color: #F8F9FA; }
+.container { padding: 20rpx; }
+.daily-quote-card {
+  background: linear-gradient(135deg, #8FBC8F, #A5D6A7);
+  border-radius: 20rpx;
+  padding: 40rpx;
+  color: white;
+  box-shadow: 0 8rpx 20rpx rgba(143, 188, 143, 0.3);
+  text-align: center;
+  margin-bottom: 30rpx;
+}
+.quote-content { font-size: 32rpx; font-style: italic; margin: 20rpx 0; letter-spacing: 2rpx; }
+.tips { font-size: 20rpx; opacity: 0.8; }
+.tab-box { display: flex; justify-content: space-around; background: #fff; padding: 20rpx; border-radius: 15rpx; margin-bottom: 20rpx;}
+.tab { font-size: 30rpx; color: #666; font-weight: bold; }
+.tab.active { color: #8FBC8F; border-bottom: 6rpx solid #8FBC8F; padding-bottom: 10rpx; }
+.post-item { background: #fff; border-radius: 20rpx; padding: 30rpx; margin-bottom: 20rpx; }
+.user-info { display: flex; align-items: center; margin-bottom: 20rpx; }
+.avatar-placeholder { width: 60rpx; height: 60rpx; border-radius: 50%; background: #ccc; margin-right: 20rpx; }
+.nickname { font-size: 28rpx; color: #333; font-weight: bold;}
+.tag { margin-left: auto; background: #E8F5E9; color: #4CAF50; padding: 4rpx 12rpx; border-radius: 10rpx; font-size: 22rpx; }
+.content-text { font-size: 28rpx; color: #444; line-height: 1.6; margin-bottom: 20rpx; }
+.media-box { display: flex; flex-wrap: wrap; gap: 10rpx; margin-bottom: 20rpx;}
+.media-img { width: 200rpx; height: 200rpx; border-radius: 10rpx; }
+.interaction-bar { border-top: 2rpx solid #eee; padding-top: 20rpx; display: flex; justify-content: flex-end;}
+.action-btn { font-size: 26rpx; color: #666; }
+.empty-tip { text-align: center; color: #999; margin-top: 100rpx; font-size: 28rpx;}

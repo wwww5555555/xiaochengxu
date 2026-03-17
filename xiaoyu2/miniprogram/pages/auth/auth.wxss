@@ -1,0 +1,7 @@
+/* pages/auth/auth.wxss */
+page { background: #F5F5DC; padding: 40rpx; box-sizing: border-box; }
+.header { margin-bottom: 60rpx; }
+.title { font-size: 48rpx; color: #2E8B57; font-weight: bold; margin-bottom: 10rpx; }
+.subtitle { font-size: 26rpx; color: #666; }
+.input { background: #fff; border-radius: 16rpx; padding: 30rpx; margin-bottom: 30rpx; box-shadow: 0 4rpx 12rpx rgba(0,0,0,0.05); }
+.btn-submit { background: #8FBC8F; color: white; border-radius: 50rpx; font-weight: bold; padding: 20rpx 0; }
